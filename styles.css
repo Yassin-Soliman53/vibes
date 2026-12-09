@@ -8,10 +8,11 @@
         body {
             background: #101827;
             color: white;
+            grid-template-rows: auto auto 1fr auto;
         }
 
         nav {
-            background: #c90024;
+            background: #102b63;
             padding: 20px 8%;
             display: flex;
             justify-content: space-between;
