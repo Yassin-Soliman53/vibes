@@ -87,6 +87,7 @@
             border-radius: 12px;
             width: 220px;
             transition: 0.3s;
+            box-shadow: 0 4px 6px rgb(14, 12, 118);
         }
 
         .card:hover {
