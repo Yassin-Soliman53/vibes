@@ -58,6 +58,10 @@
             font-weight: bold;
             cursor: pointer;
         }
+        .hero button:hover {
+            background: #f0f0f0;
+            color: #1400a8;
+        }
 
         section {
             padding: 60px 10%;
